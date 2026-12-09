@@ -7,6 +7,7 @@ public class FizzBuzzRuleTest {
         assertEquals("FizzBuzz", FizzBuzzRule.apply(15));
         assertEquals("FizzBuzz", FizzBuzzRule.apply(30));
         assertEquals("FizzBuzz", FizzBuzzRule.apply(45));
+        assertEquals("FizzBuzz", FizzBuzzRule.apply(90));
     }
 
     @Test
@@ -14,5 +15,11 @@ public class FizzBuzzRuleTest {
         assertEquals("", FizzBuzzRule.apply(3));
         assertEquals("", FizzBuzzRule.apply(5));
         assertEquals("", FizzBuzzRule.apply(7));
+    }
+
+    @Test
+    public void testBoundaryValues() {
+        assertEquals("", FizzBuzzRule.apply(1));
+        assertEquals("", FizzBuzzRule.apply(100));
     }
 }
